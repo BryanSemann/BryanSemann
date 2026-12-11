@@ -16,11 +16,11 @@
 
 ### Featured Project
 
-#### 🎲 [TavernKeeper — Official Showcase & Releases](https://github.com/BryanSemann/tavernkeeper-releases)
+#### 🎲 [TavernKeeper — Architecture & Product Showcase](https://github.com/BryanSemann/tavernkeeper-showcase)
 > Multi-platform tabletop RPG campaign manager, audited Pix billing ledger, and real-time TV Scene Director.
 
 - **Stack:** Flutter (Web, Android, iOS), Dart, Riverpod, `go_router`, Supabase (Auth, PostgreSQL + RLS, Realtime, Storage, Edge Functions), Firebase Hosting.
-- **Engineering Metrics:** **84 automated test files**, **20 SQL migrations** with dedicated `db-security` CI checks, **3 Deno Edge Functions**, and automated multi-platform GitHub Actions CI/CD (Web + Android `.apk` + iOS `.ipa`).
+- **Engineering Metrics:** **84 automated test files**, **20 SQL migrations** with dedicated `db-security` CI checks, **3 Deno Edge Functions**, and automated multi-platform GitHub Actions CI/CD (Web, Android & iOS).
 
 ---
 
